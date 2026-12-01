@@ -1,5 +1,7 @@
 # Cleaner
 
+![Cleaner mockup](https://raw.githubusercontent.com/Blackout-78/Cleaner/main/docs/mockups/android.png)
+
 Private, fully offline Android phone cleaner (Night style). No internet permission.
 
 - Home: storage bar and one-tap scan
